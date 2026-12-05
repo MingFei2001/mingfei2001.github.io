@@ -12,6 +12,8 @@ This repository contains a simple personal portfolio website intended for GitHub
 ### Rule 2: Keep It Simple
 
 - Avoid filler and decorative language. Keep writing clear and concise.
+- Write website copy, the README, and other human-facing text naturally for their intended readers. Avoid agent-facing instructions, internal workflow or session notes, and generic template language in public-facing content.
+- Give human-facing text an extra review for tone and clarity before delivery. `AGENTS.md` is the exception and may contain agent-facing instructions.
 
 ### Rule 3: Markdown First
 
