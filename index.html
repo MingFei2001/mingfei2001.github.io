@@ -1,54 +1,205 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Portfolio of Tham Ming Fei.">
+    <meta name="description" content="Tham Ming Fei's portfolio of infrastructure, systems, and development projects.">
     <title>Tham Ming Fei — Portfolio</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="theme.js" defer></script>
   </head>
   <body>
+    <!-- GitHub mark from Primer Octicons, MIT License
+    Copyright (c) 2026 GitHub Inc.
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE. -->
+    <svg class="icon-definitions" aria-hidden="true" width="0" height="0">
+      <symbol id="github-mark" viewBox="0 0 24 24">
+        <path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/>
+      </symbol>
+    </svg>
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
-      <a class="site-name" href="#top">Tham Ming Fei</a>
-      <nav aria-label="Main navigation">
-        <ul class="navigation">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">Tham Ming Fei</a>
+        <nav class="navigation" aria-label="Main navigation">
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#interests">Interests</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="theme-switch" id="theme-switch" type="button" role="switch" aria-label="Dark mode" aria-checked="true" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42M6.35 17.65l-1.42 1.42"></path>
+          </svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"></path>
+          </svg>
+        </button>
+      </div>
     </header>
+    <p class="theme-notice" id="theme-notice" role="status" hidden></p>
 
-    <main id="main">
+    <main class="wrap" id="main">
       <section class="hero" id="top" aria-labelledby="intro-title">
-        <p class="eyebrow">Portfolio</p>
+        <p class="eyebrow">IT professional by trade, tech enthusiast by passion</p>
         <h1 id="intro-title">Tham Ming Fei</h1>
-        <p class="intro">A short introduction will go here.</p>
-        <a class="text-link" href="https://www.linkedin.com/in/mingfei-tham/">
-          LinkedIn profile
-        </a>
-      </section>
-
-      <section class="content-section" id="about" aria-labelledby="about-title">
-        <h2 id="about-title">About</h2>
-        <p>Personal and professional background will go here.</p>
+        <p class="lead">Focused on server technology, Linux administration, and backend development.</p>
+        <p class="personal-intro">I sometimes spend more time engineering a solution than solving the original problem. Away from work, I enjoy IT gadgets, anime and subculture, audio gear, and mechanical keyboards.</p>
+        <div class="hero-links">
+          <a href="#projects">Explore my projects ↓</a>
+          <span class="link-divider" aria-hidden="true">|</span>
+          <a href="https://github.com/MingFei2001">GitHub ↗</a>
+          <span class="link-divider" aria-hidden="true">|</span>
+          <a href="https://www.linkedin.com/in/mingfei-tham/">LinkedIn ↗</a>
+        </div>
       </section>
 
       <section class="content-section" id="experience" aria-labelledby="experience-title">
-        <h2 id="experience-title">Experience</h2>
-        <p>Experience and selected work will go here.</p>
+        <div class="section-heading">
+          <h2 id="experience-title">Experience</h2>
+          <p>Infrastructure and systems</p>
+        </div>
+        <div class="entries">
+          <article class="entry">
+            <div class="entry-top">
+              <h3>Configuration Technician</h3>
+              <span class="date">Apr 2025 – Present</span>
+            </div>
+            <p class="company">World Wide Technology</p>
+            <p>Perform day-0 QA for network devices, including DOA and Firmware/OS checks and pre-deployment configuration for plug-and-play delivery.</p>
+            <p>Set up a copyparty HTTP file server for batch firmware downloads, with Nginx routing for access without specifying a port.</p>
+          </article>
+          <article class="entry">
+            <div class="entry-top">
+              <h3>System Engineer Intern</h3>
+              <span class="date">Sep 2024 – Jan 2025</span>
+            </div>
+            <p class="company">CHB Technology Pte Ltd</p>
+            <p>Worked with server configuration, network deployment, and NAS setup.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">Projects</h2>
+          <p>Things I’ve built</p>
+        </div>
+        <div class="entries projects">
+          <article class="entry project">
+            <div>
+              <h3>Bundles</h3>
+              <p>Bash scripts for setting up Debian-based systems.</p>
+              <div class="tags"><span>Bash</span><span>Linux</span><span>Server</span></div>
+            </div>
+            <a class="project-link" href="https://github.com/MingFei2001/bundles" aria-label="View Bundles repository on GitHub" title="View Bundles on GitHub"><svg aria-hidden="true"><use href="#github-mark"></use></svg></a>
+          </article>
+          <article class="entry project">
+            <div>
+              <h3>SFTP Overdose</h3>
+              <p>A Python tool for testing SFTP connection limits and speed.</p>
+              <div class="tags"><span>Python</span><span>SFTP</span><span>Linux</span></div>
+            </div>
+            <a class="project-link" href="https://github.com/MingFei2001/SFTP_Overdose" aria-label="View SFTP Overdose repository on GitHub" title="View SFTP Overdose on GitHub"><svg aria-hidden="true"><use href="#github-mark"></use></svg></a>
+          </article>
+          <article class="entry project">
+            <div>
+              <h3>HeyAPI</h3>
+              <p>A Go web server for exploring backend development and API endpoints.</p>
+              <div class="tags"><span>Go</span><span>APIs</span></div>
+            </div>
+            <a class="project-link" href="https://github.com/MingFei2001/HeyAPI" aria-label="View HeyAPI repository on GitHub" title="View HeyAPI on GitHub"><svg aria-hidden="true"><use href="#github-mark"></use></svg></a>
+          </article>
+          <article class="entry project">
+            <div>
+              <h3>Dell Server QA Automation</h3>
+              <p>A dashboard for collecting Dell server logs through the iDRAC Redfish API.</p>
+              <div class="tags"><span>Redfish</span><span>Servers</span></div>
+            </div>
+            <a class="project-link" href="https://github.com/MingFei2001/Dell-Server-QA-Automation" aria-label="View Dell Server QA Automation repository on GitHub" title="View Dell Server QA Automation on GitHub"><svg aria-hidden="true"><use href="#github-mark"></use></svg></a>
+          </article>
+          <article class="entry project">
+            <div>
+              <h3>Portfolio</h3>
+              <p>My personal website. You’re looking at it now!</p>
+              <div class="tags"><span>Web Development</span><span>DevOps</span></div>
+            </div>
+            <a class="project-link" href="https://github.com/MingFei2001/mingfei2001.github.io" aria-label="View Portfolio repository on GitHub" title="View Portfolio on GitHub"><svg aria-hidden="true"><use href="#github-mark"></use></svg></a>
+          </article>
+          <article class="entry project">
+            <div>
+              <h3>ColorSchema</h3>
+              <p>Color schemes in multiple formats for tools and applications.</p>
+              <div class="tags"><span>Markdown</span><span>JSON</span><span>YAML</span><span>TOML</span></div>
+            </div>
+            <a class="project-link" href="https://github.com/MingFei2001/colorschema" aria-label="View ColorSchema repository on GitHub" title="View ColorSchema on GitHub"><svg aria-hidden="true"><use href="#github-mark"></use></svg></a>
+          </article>
+          <article class="entry project">
+            <div>
+              <h3>Dotfiles</h3>
+              <p>Configuration files for my Linux desktop setup.</p>
+              <div class="tags"><span>Linux</span><span>Configuration</span></div>
+            </div>
+            <a class="project-link" href="https://github.com/MingFei2001/dotfiles" aria-label="View Dotfiles repository on GitHub" title="View Dotfiles on GitHub"><svg aria-hidden="true"><use href="#github-mark"></use></svg></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="education" aria-labelledby="education-title">
+        <div class="section-heading"><h2 id="education-title">Education</h2></div>
+        <div class="entries">
+          <article class="entry">
+            <div class="entry-top"><h3>Ngee Ann Polytechnic</h3><span class="date">2022 – 2024</span></div>
+            <p>Diploma of Cybersecurity &amp; Digital Forensic</p>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><h3>SMK Taman Universiti</h3><span class="date">2013 – 2017</span></div>
+            <p>SPM (Malaysia O-level equivalent)</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="interests" aria-labelledby="interests-title">
+        <div class="section-heading">
+          <h2 id="interests-title">Personal interests</h2>
+          <p>A few things I enjoy exploring</p>
+        </div>
+        <div class="interests">
+          <article class="interest-card"><h3>Audio</h3><p>IEMs and wired headphones.</p></article>
+          <article class="interest-card"><h3>Keyboards</h3><p>Mechanical keyboards.</p></article>
+          <article class="interest-card"><h3>Linux</h3><p>Linux systems and desktop setups.</p></article>
+          <article class="interest-card"><h3>IT gadgets</h3><p>Exploring tech and tools.</p></article>
+          <article class="interest-card"><h3>Pokémon</h3><p>Games and adventures.</p></article>
+          <article class="interest-card"><h3>Anime</h3><p>Exploring different series.</p></article>
+        </div>
       </section>
 
       <section class="content-section" id="contact" aria-labelledby="contact-title">
-        <h2 id="contact-title">Contact</h2>
-        <p>Contact details will go here.</p>
+        <div class="section-heading"><h2 id="contact-title">Contact</h2></div>
+        <ul class="contact-links">
+          <li><span class="contact-icon" aria-hidden="true">✉️</span><a href="mailto:minfei2001@gmail.com">minfei2001@gmail.com</a></li>
+          <li><span class="contact-icon" aria-hidden="true"><svg><use href="#github-mark"></use></svg></span><a href="https://github.com/MingFei2001">GitHub ↗</a></li>
+          <li><span class="contact-icon" aria-hidden="true">🔗</span><a href="https://www.linkedin.com/in/mingfei-tham/">LinkedIn ↗</a></li>
+        </ul>
       </section>
     </main>
-
-    <footer class="site-footer">
-      <p>Tham Ming Fei</p>
-    </footer>
+    <footer class="site-footer"><div class="wrap">Tham Ming Fei</div></footer>
   </body>
 </html>
